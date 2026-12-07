@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KSP Al Hikmah Digital Portal</title>
+    <meta name="description" content="Digital dashboard for members of Koperasi Simpan Pinjam Al Hikmah to check savings and interact with AI financial assistant." />
+    <meta property="og:title" content="KSP Al Hikmah Digital Portal" />
+    <meta property="og:description" content="Digital dashboard for members of Koperasi Simpan Pinjam Al Hikmah to check savings and interact with AI financial assistant." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      window.onerror = function(msg, url, lineNo, columnNo, error) {
+        const errorDiv = document.createElement('div');
+        errorDiv.style.position = 'fixed';
+        errorDiv.style.top = '0';
+        errorDiv.style.left = '0';
+        errorDiv.style.width = '100%';
+        errorDiv.style.background = '#fee2e2';
+        errorDiv.style.color = '#991b1b';
+        errorDiv.style.padding = '20px';
+        errorDiv.style.zIndex = '9999';
+        errorDiv.style.fontSize = '12px';
+        errorDiv.style.fontFamily = 'monospace';
+        errorDiv.innerHTML = '<strong>Aplikasi Error:</strong> ' + msg + '<br><small>' + url + ' line: ' + lineNo + '</small>';
+        document.body.appendChild(errorDiv);
+        return false;
+      };
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; background-color: #f8fafc; margin: 0; }
+      .animate-in { animation: fadeIn 0.5s ease-out; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

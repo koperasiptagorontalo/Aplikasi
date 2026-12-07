@@ -1,0 +1,10 @@
+{
+  "name": "KSP Al Hikmah Digital Portal",
+  "description": "Digital dashboard for members of Koperasi Simpan Pinjam Al Hikmah to check savings and interact with AI financial assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
